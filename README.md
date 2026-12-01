@@ -41,6 +41,7 @@ They are new. Each was reviewed once by an independent model and revised, and no
 | [`standup`](skills/standup/SKILL.md) | Drafts a short daily standup update from Slack, GitHub, Jira and calendar. |
 | [`timesheet`](skills/timesheet/SKILL.md) | Drafts copy-paste daily timesheet lines from Slack, GitHub, Linear and Outlook calendar. |
 | [`chrome-tab-groups`](skills/chrome-tab-groups/SKILL.md) | Organizes Chrome vertical tabs into named groups on macOS. |
+| [`tailor-cv`](skills/tailor-cv/SKILL.md) | Picks the best CV for a job posting or builds a tailored variant from the closest one. |
 
 ## Install
 
@@ -55,7 +56,7 @@ The script only creates symlinks and refuses to overwrite a real directory. To t
 
 ## Personal configuration
 
-Skills never hard-code personal identifiers. The few that need them (`standup`, `timesheet`, `chrome-tab-groups`) read a `user-context.local.md` next to their `SKILL.md`; that file is gitignored. Copy the committed template and fill it in:
+Skills never hard-code personal identifiers. The few that need them (`standup`, `timesheet`, `chrome-tab-groups`, `tailor-cv`) read a `user-context.local.md` next to their `SKILL.md`; that file is gitignored. Copy the committed template and fill it in:
 
 ```bash
 cp skills/standup/user-context.example.md skills/standup/user-context.local.md
