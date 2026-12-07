@@ -38,6 +38,7 @@ They are new. Each was reviewed once by an independent model and revised, and no
 
 | Skill | What it does |
 |---|---|
+| [`dev-cleanup`](skills/dev-cleanup/SKILL.md) | Reclaims developer disk space and verifies backups before removing idle worktrees with local changes. |
 | [`standup`](skills/standup/SKILL.md) | Drafts a short daily standup update from Slack, GitHub, Jira and calendar. |
 | [`timesheet`](skills/timesheet/SKILL.md) | Drafts copy-paste daily timesheet lines from Slack, GitHub, Linear and Outlook calendar. |
 | [`chrome-tab-groups`](skills/chrome-tab-groups/SKILL.md) | Organizes Chrome vertical tabs into named groups on macOS. |
